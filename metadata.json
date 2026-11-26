@@ -1,0 +1,6 @@
+{
+  "name": "Noche Sin Censura",
+  "description": "Juego interactivo para parejas (+18) con tablero, cartas aleatorias, retos, confesiones y niveles de intensidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
